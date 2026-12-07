@@ -1,6 +1,6 @@
 # Draft 1.0.1
 
-Unterstützung für Entwurfsseiten. Entwickelt von Anna Svensson.
+Unterstützung für Entwurfsseiten. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 
@@ -64,5 +64,3 @@ Layoutdatei um alle Entwurfseiten anzuzeigen:
     </div>
     </div>
     <?php $this->yellow->layout("footer") ?>
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).

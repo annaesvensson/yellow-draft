@@ -1,6 +1,6 @@
 # Draft 1.0.1
 
-Support for draft pages. Developed by Anna Svensson.
+Support for draft pages. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
@@ -64,5 +64,3 @@ Layout file for showing all draft pages:
     </div>
     </div>
     <?php $this->yellow->layout("footer") ?>
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).

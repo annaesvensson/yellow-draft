@@ -1,6 +1,6 @@
 # Draft 1.0.1
 
-Stöd för draftsidor. Utvecklad av Anna Svensson.
+Stöd för draftsidor. Tillägg för Yellow. Utvecklad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 
@@ -64,5 +64,3 @@ Layoutfil för att visa alla draftsidor:
     </div>
     </div>
     <?php $this->yellow->layout("footer") ?>
-
-Har du några frågor? [Få hjälp](https://datenstrom.se/sv/yellow/help/).
